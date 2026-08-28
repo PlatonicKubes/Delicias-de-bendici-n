@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicias de bendición</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Tarjera del reproductor de Radio-->
+    <section class="tarjeta-radio"> 
+        <div class="encabezado-radio">
+           <span class="insignia-EnVivo"></span>
+           <h2>Refrigerio para tu alma</h2>
+           <p>Escucha nuestra transmisión en directo</p>
+        </div>
+
+    <!-- Etiqueta de audio nativa (oculta para usar nuestros propios controles) -->   
+    <audio id="radio-stream" src="https://radiohd4.streaminghd.co:8190/stream"></audio>
+
+    <!-- Controles interactivos-->   
+    <div class="controles-radio">
+           <button id="btn-reproducir" class="btn-radio">Reproducir</button>
+               <div class="contenedor-volumen">
+               <label for="control-volumen">Volumen</label>
+               <input type="range" id="control-volumen" min="0" max="1" step="0.1" value="1">
+           </div>
+         </div>
+    </section>
+    
+ <script src="script.js"></script>
+</body>
+</html>
